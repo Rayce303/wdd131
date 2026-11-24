@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="utf-8" />
+		<title>Site Plan</title>
+		<link type="text/css" rel="stylesheet" href="site-plan.css" />
+	</head>
+
+	<body>
+		<header>
+			<h1>Movie Guesser Project Plan</h1>
+			<h2>Rayce O'Rullian</h2>
+			<h2>WDD 131</h2>
+			<!-- In the header above, add the name or your site, your name and class number. For example if you are in section 3 you would put WDD 131.03 -->
+		</header>
+		<main>
+			
+			<hr />
+			<h2>Overview</h2>
+			<h3>Purpose</h3>
+			<p>The purpose of this project is to simply entertain the user by quizzing them with picture riddles.</p>
+
+			<h3>Audience</h3>
+			<p>The audience will be anyone who's a fan of a wide variety of movies / movie buffs.</p>
+
+			<h3>Dynamic elements</h3>
+			<p>
+                Movie posters and their corresponding picture riddles will be stored in a JavaScript array. The user can type into a
+                field, and every time they press the "submit" button, their input will be compared to the movie's title. The movie poster
+                will get gradually less blurry with each guess.
+            </p>
+
+			<hr />
+			<h2>Branding</h2>
+			<h3>Website Logo</h3>
+			<img src="logo.png" alt="Logo image" />
+			<hr />
+			<h2>Style Guide</h2>
+
+			<h3>Color Palette</h3>
+
+			<!-- Copy and paste the URL to your finished palette below Make sure to paste it into both spots -->
+			Palette URL:
+			<a
+				href="https://coolors.co/0d3b66-faf3d7-ee964b-ffffff"
+				target="_blank"
+				>https://coolors.co/0d3b66-faf3d7-ee964b-ffffff</a
+			>
+
+			<table class="colors">
+				<tbody>
+					<tr>
+						<th>Primary</th>
+						<th>Secondary</th>
+						<th>Accent 1</th>
+						<th>Accent 2</th>
+					</tr>
+					<!-- Replace the numbers in the boxes below with your hex color codes. Then switch to the site-plan.css file and change your colors there as well. -->
+					<tr>
+						<td class="primary" style="color: white;">[#0D3B66]</td>
+						<td class="secondary">[#faf3d7]</td>
+						<td class="accent1">[#EE964B]</td>
+						<td class="accent2"></td>
+					</tr>
+				</tbody>
+			</table>
+
+			
+
+			<h3>Pseudocode for your project</h3>
+
+			<p>
+				movieArray = {<br>
+					cover image<br>
+					riddle image<br>
+					name<br>
+					repeat 10 of these entries<br>
+				}<br><br>
+
+				randomVariable = choose random array item given the length of the array.<br>
+				livesVariable = 3<br><br>
+
+				function: event listener(click the submit button) {<br>
+					inputTextVariable = the VALUE of the input field.<br><br>
+
+					IF (inputTextVariable === current movie name) OR (lives === 0) {<br>
+						unblur the image<br>
+					}<br>
+					ELSE {<br>
+						subtract a life<br>
+					}<br>
+				}<br><br>
+
+				function: display movie and riddle() {<br>
+					pics = query selector(choose the main element where the images go)<br>
+					pics innerHTML = `<br>
+						[the nicely formatted HTML will go here.]<br>
+					`<br>
+				}<br><br>
+
+				display movie and riddle(randomVariable)
+			</p>
+
+			<h3>Wireframes</h3>
+			<p>
+				Create wireframes for your project page(s). One for each page and list them
+				here. 
+			</p>
+
+			<h3>Landing page</h3>
+			<p>
+				The background will be that light sandy color, the title and text will be dark blue, the input field will be white,
+                the "submit" button will be orange, and the images will have dark blue borders with rounded corners. The "submit"
+                button will change to say "next" once the current movie has been revealed.
+			</p>
+			<img src="./wireframe.jpg" alt="home page wireframe" style="width: 800px;"/>
+		</main>
+	</body>
+</html>
